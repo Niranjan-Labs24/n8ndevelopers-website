@@ -1,0 +1,226 @@
+.revamp-site .answers-hero .wrap {
+  display: block;
+}
+
+.revamp-site .answers-hero .phero-c {
+  max-width: 940px;
+}
+
+.revamp-site .answers-hero h1 span {
+  color: var(--o-ink);
+}
+
+.revamp-site .answer-stats,
+.revamp-site .answer-heading-meta,
+.revamp-site .answer-card-top,
+.revamp-site .answer-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.revamp-site .answer-stats {
+  gap: 10px 24px;
+  color: var(--ink-2);
+}
+
+.revamp-site .answer-stats b {
+  color: var(--ink);
+}
+
+.revamp-site .answers-content {
+  padding-block: clamp(32px, 5vw, 72px);
+}
+
+.revamp-site .answers-list,
+.revamp-site .answer-related-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.revamp-site .answer-card,
+.revamp-site .answer-related-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: clamp(20px, 2.2vw, 30px);
+  transition: border-color .18s, box-shadow .18s;
+}
+
+.revamp-site .answer-card:hover,
+.revamp-site .answer-related-card:hover {
+  color: var(--ink);
+  border-color: var(--o);
+  box-shadow: var(--sh);
+}
+
+.revamp-site .answer-card-top,
+.revamp-site .answer-card-foot {
+  width: 100%;
+}
+
+.revamp-site .answer-icon {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  transform: rotate(-5deg);
+}
+
+.revamp-site .answer-card-top .answer-icon {
+  margin-left: auto;
+}
+
+.revamp-site .answers-list li:nth-child(even) .answer-icon {
+  transform: rotate(5deg);
+}
+
+.revamp-site .answer-number,
+.revamp-site .answer-tag,
+.revamp-site .answer-label {
+  font: 700 12px/1.4 var(--mono);
+  letter-spacing: .04em;
+}
+
+.revamp-site .answer-tag,
+.revamp-site .answer-label {
+  text-transform: uppercase;
+  color: var(--o-ink);
+}
+
+.revamp-site .answer-tag {
+  padding: 4px 8px;
+  background: var(--o-t);
+  border-radius: var(--r-xs);
+}
+
+.revamp-site .answer-card h2 {
+  font-size: clamp(21px, 2vw, 26px);
+  font-weight: 800;
+  line-height: 1.14;
+}
+
+.revamp-site .answer-card p,
+.revamp-site .answers-note {
+  color: var(--ink-2);
+}
+
+.revamp-site .answer-heading-meta code,
+.revamp-site .answer-card-foot code,
+.revamp-site .answer-meta code {
+  overflow-wrap: anywhere;
+  font: 500 12px/1.6 var(--mono);
+  color: var(--ink-2);
+}
+
+.revamp-site .answer-card-foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  justify-content: space-between;
+}
+
+.revamp-site .answers-note {
+  margin-top: 24px;
+  font-size: 14px;
+}
+
+.revamp-site .answer-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr);
+  align-items: start;
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.revamp-site .answer-short,
+.revamp-site .answer-meta {
+  padding: clamp(22px, 3.4vw, 44px);
+}
+
+.revamp-site .answer-short .answer-icon {
+  margin-bottom: 20px;
+}
+
+.revamp-site .answer-short p {
+  margin-top: 10px;
+  font-size: clamp(19px, 2vw, 26px);
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.revamp-site .answer-short .ctas {
+  justify-content: flex-start;
+}
+
+.revamp-site .answer-meta {
+  padding: 24px;
+  background: var(--bg-2);
+}
+
+.revamp-site .answer-meta dl > div {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.revamp-site .answer-meta dt {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.revamp-site .answer-meta dd {
+  font-weight: 700;
+}
+
+.revamp-site .answer-related {
+  margin-block: 32px;
+}
+
+.revamp-site .answer-related-grid {
+  margin-top: 12px;
+}
+
+.revamp-site .answer-related-card {
+  gap: 10px;
+  padding: 18px;
+}
+
+.revamp-site .answer-related-card .lnk {
+  margin-top: auto;
+}
+
+.revamp-site .answer-pagination {
+  display: flex;
+  gap: 14px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-weight: 700;
+}
+
+.revamp-site .answer-pagination [rel="next"] {
+  margin-left: auto;
+  text-align: right;
+}
+
+@media (max-width: 960px) {
+  .revamp-site .answers-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .revamp-site .answer-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .revamp-site .answers-list,
+  .revamp-site .answer-related-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .revamp-site .answer-card-foot code {
+    flex: 1 1 160px;
+  }
+}

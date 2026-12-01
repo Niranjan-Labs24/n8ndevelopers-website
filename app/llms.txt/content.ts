@@ -1,8 +1,10 @@
 import { Element, Text, htmlToDOM, type DOMNode } from "html-react-parser"
-import { designRoutes, getDesignPage } from "@/lib/design-pages"
+import { designRoutes, getDesignPage, siteUrl } from "@/lib/design-pages"
+import { answerHubPath, answerPath } from "@/lib/answer-paths"
+import answerContent from "@/content/answers.json"
 import { CADLENLY_URL } from "@/app/constants"
 
-const siteUrl = "https://www.n8ndevelopers.com"
+const { hub, answers } = answerContent
 const absolute = (href: string) => new URL(href, siteUrl).toString()
 const text = (value: string) => value.replace(/[\t \u00a0]+/g, " ").replace(/ *\n */g, "\n").replace(/\n{3,}/g, "\n\n").trim()
 
@@ -51,6 +53,11 @@ Public information about n8n automation services, the forward deployed engineeri
 
 ${entries}
 
+## n8n questions answered
+
+- [${hub.title}](${absolute(answerHubPath)}): ${hub.description}
+${answers.map(({ question, slug }) => `- [${question}](${absolute(answerPath(slug))})`).join("\n")}
+
 ## Existing resources and contact
 
 - [Blog](${siteUrl}/blogs): Existing tutorials and insights; its content and publishing integration are unchanged.
@@ -80,6 +87,14 @@ export function llmsFull(): string {
 This document contains readable excerpts from the public marketing pages. The canonical web pages remain the primary sources. Navigation, form fields, booking controls and scripts are omitted. Blog articles are not duplicated here; read the existing blog at ${siteUrl}/blogs.
 
 ${documents}
+
+## ${hub.title}
+
+Canonical URL: ${absolute(answerHubPath)}
+
+${hub.description}
+
+${answers.map(({ question, slug, answer }) => `### ${question}\n\nCanonical URL: ${absolute(answerPath(slug))}\n\n${answer}`).join("\n\n")}
 `
 }
 
