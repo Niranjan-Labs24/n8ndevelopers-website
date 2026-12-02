@@ -39,66 +39,70 @@
 .revamp-site .booking-dialog-link{padding:12px 24px 24px;text-align:center;font-size:12px}.revamp-site .booking-dialog-link a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.revamp-site .booking-dialog{width:calc(100% - 20px);max-height:calc(100dvh - 20px)}.revamp-site .booking-dialog-head{padding:20px;gap:12px}.revamp-site .booking-dialog-head h2{font-size:22px}.revamp-site .booking-calendar{padding:12px 2px 2px}}
 
-/* Labs 24 relationship diagram in the announcement landing page. */
-.revamp-site .l24-lock {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: center;
-  width: 100%;
-  max-width: 560px;
-  justify-self: center;
-}
-.revamp-site .l24-l {
-  display: grid;
-  justify-items: center;
-  align-content: center;
-  gap: 12px;
-  min-height: 164px;
-  padding: 16px;
-  text-align: center;
-  box-shadow: var(--sh);
-}
-.revamp-site .l24-l img {
-  width: min(100%, 160px);
-  height: 62px;
-  object-fit: contain;
-}
-.revamp-site .l24-l > span:last-child {
-  font: 700 12px/1.4 var(--f);
-}
-.revamp-site .l24-l.dk {
-  background: var(--ink-s);
-  color: #fff;
-}
-.revamp-site .l24-l .client-wordmark {
-  color: inherit;
-  line-height: 62px;
-}
+/* Labs 24 parent and team cards. */
+.revamp-site .l24-lock,
+.revamp-site .l24-l,
 .revamp-site .l24-join {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 4px;
-  color: var(--o-ink);
-  font: 600 11px/1.4 var(--mono);
+}
+.revamp-site .l24-lock {
+  padding: 12px 18px 18px 0;
+}
+.revamp-site .l24-l {
+  gap: 12px;
+  padding: 26px 34px;
+  width: min(100%, 320px);
+  border: 2px solid var(--ink-s);
+  box-shadow: 8px 8px 0 var(--ink-s);
+  transform: rotate(-2deg);
+}
+.revamp-site .l24-l.dk {
+  transform: rotate(2deg);
+}
+.revamp-site .l24-l img {
+  height: 38px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+.revamp-site .l24-l .client-wordmark {
+  line-height: 38px;
+  color: var(--ink);
+}
+.revamp-site .l24-l > span:last-child {
+  font: 500 11.5px var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.revamp-site .l24-join {
+  padding-block: 6px;
 }
 .revamp-site .l24-join i {
-  width: clamp(6px, 1vw, 16px);
-  border-top: 1px dashed currentColor;
+  width: 2px;
+  height: 22px;
+  background: var(--ink-s);
+}
+.revamp-site .l24-join b {
+  padding: 6px 10px;
+  border-radius: 3px;
+  background: var(--o);
+  color: #fff;
+  font: 700 11px var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 .revamp-site .card.l24-me {
   border-color: var(--o);
+  box-shadow: 0 0 0 1px var(--o);
 }
-@media (max-width: 480px) {
-  .revamp-site .l24-lock {
-    grid-template-columns: minmax(0, 1fr);
-    max-width: 290px;
-  }
-  .revamp-site .l24-l { min-height: 110px; gap: 4px; }
-  .revamp-site .l24-join { flex-direction: column; }
-  .revamp-site .l24-join i {
-    width: 0;
-    height: 8px;
-    border-top: 0;
-    border-left: 1px dashed currentColor;
-  }
+.revamp-site .l24-steps .ico,
+.revamp-site .l24-std .pc .ico {
+  width: 48px;
+  height: 48px;
+}
+@media (max-width: 940px) {
+  .revamp-site .l24-lock { display: none; }
 }

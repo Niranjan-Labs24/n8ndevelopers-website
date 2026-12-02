@@ -23,7 +23,9 @@ export default function AnswersPage() {
               <div className="answer-card-top">
                 <span className="answer-number">{answer.number}</span>
                 <span className="answer-tag">{answer.category}</span>
-                <img className="answer-icon" src={answer.icon} width="54" height="54" alt="" loading="lazy" />
+                <figure className="ic">
+                  <img src={answer.icon} width="58" height="58" alt="" loading="lazy" />
+                </figure>
               </div>
               <h2>{answer.question}</h2>
               <p>{answer.answer}</p>

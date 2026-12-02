@@ -8,7 +8,7 @@ type Answer = (typeof data.answers)[number]
 
 export function AnswersHero({ answer, children }: { answer?: Answer; children: ReactNode }) {
   return (
-    <header className="phero answers-hero">
+    <header className={answer ? "phero answers-hero answer-detail-hero" : "phero answers-hero"}>
       <div className="dots" aria-hidden="true" />
       <div className="wrap">
         <div className="phero-c">
