@@ -34,7 +34,7 @@ export function Header() {
   }, [dropdownOpen, menuOpen])
   return <>
     <a className="skip-link" href="#main-content">Skip to content</a>
-    <div className="annc" role="note"><div className="wrap"><span>n8nDevelopers is now part of <a className="annc-l" href="https://labs24.co" target="_blank" rel="noopener noreferrer">Labs 24</a> - Forward deployed engineering company</span><a href="/about">Learn more →</a></div></div>
+    <div className="annc" role="note"><div className="wrap"><span>n8nDevelopers is now part of <a className="annc-l" href="https://labs24.co" target="_blank" rel="noopener noreferrer">Labs 24</a> - Forward deployed engineering company</span><a href="/labs-24">Learn more →</a></div></div>
     <nav className="nav" aria-label="Main navigation"><div className="wrap">
       <a className="logo" href="/" aria-label="n8n Developers home"><img src="/assets/logo/n8n-developers-logo.png" alt="n8nDevelopers" width="150" height="60" /></a>
       <div className="menu">

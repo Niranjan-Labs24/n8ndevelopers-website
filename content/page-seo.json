@@ -179,5 +179,15 @@
       "business process automation",
       "embedded engineers"
     ]
+  },
+  "/labs-24": {
+    "description": "n8n Developers is the n8n automation team of Labs 24, a forward deployed engineering company. Same team and approach, backed by the wider Labs 24 group.",
+    "keywords": [
+      "Labs 24",
+      "n8n Developers",
+      "forward deployed engineering",
+      "n8n automation team",
+      "Teams24"
+    ]
   }
 }

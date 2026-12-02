@@ -38,3 +38,67 @@
 .revamp-site .booking-fallback img{width:72px;height:72px}.revamp-site .booking-fallback h4{font-size:24px;line-height:1.2;font-weight:800;letter-spacing:-.035em}.revamp-site .booking-fallback p{font-size:14px;color:var(--ink-2);max-width:35ch}
 .revamp-site .booking-dialog-link{padding:12px 24px 24px;text-align:center;font-size:12px}.revamp-site .booking-dialog-link a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.revamp-site .booking-dialog{width:calc(100% - 20px);max-height:calc(100dvh - 20px)}.revamp-site .booking-dialog-head{padding:20px;gap:12px}.revamp-site .booking-dialog-head h2{font-size:22px}.revamp-site .booking-calendar{padding:12px 2px 2px}}
+
+/* Labs 24 relationship diagram in the announcement landing page. */
+.revamp-site .l24-lock {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  max-width: 560px;
+  justify-self: center;
+}
+.revamp-site .l24-l {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 12px;
+  min-height: 164px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: var(--sh);
+}
+.revamp-site .l24-l img {
+  width: min(100%, 160px);
+  height: 62px;
+  object-fit: contain;
+}
+.revamp-site .l24-l > span:last-child {
+  font: 700 12px/1.4 var(--f);
+}
+.revamp-site .l24-l.dk {
+  background: var(--ink-s);
+  color: #fff;
+}
+.revamp-site .l24-l .client-wordmark {
+  color: inherit;
+  line-height: 62px;
+}
+.revamp-site .l24-join {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--o-ink);
+  font: 600 11px/1.4 var(--mono);
+}
+.revamp-site .l24-join i {
+  width: clamp(6px, 1vw, 16px);
+  border-top: 1px dashed currentColor;
+}
+.revamp-site .card.l24-me {
+  border-color: var(--o);
+}
+@media (max-width: 480px) {
+  .revamp-site .l24-lock {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 290px;
+  }
+  .revamp-site .l24-l { min-height: 110px; gap: 4px; }
+  .revamp-site .l24-join { flex-direction: column; }
+  .revamp-site .l24-join i {
+    width: 0;
+    height: 8px;
+    border-top: 0;
+    border-left: 1px dashed currentColor;
+  }
+}

@@ -48,6 +48,8 @@ for (const [route, page] of Object.entries(pages)) {
   assert(graph.some(node => node['@type'] === 'BreadcrumbList'), route)
   assert(graph.some(node => node['@id'] === `https://www.n8ndevelopers.com${route}#webpage`), route)
   if (route === '/') {
+    const learnMore = document.querySelector('.annc a[href="/labs-24"]')
+    assert.match(learnMore?.textContent || '', /learn more/i, 'announcement links to the Labs 24 page')
     assert(document.querySelector('a[href="/answers"]'), 'home links to answers hub')
     assert(document.querySelector('#book .bk-original'), 'booking rendered in source design section')
     assert(document.querySelector('#book .bk-cal .days') && document.querySelector('#book .bk-time .slots'), 'original calendar and time columns')
