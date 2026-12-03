@@ -61,7 +61,6 @@ ${answers.map(({ question, slug }) => `- [${question}](${absolute(answerPath(slu
 ## Existing resources and contact
 
 - [Blog](${siteUrl}/blogs): Existing tutorials and insights; its content and publishing integration are unchanged.
-- [Join the developer team](${siteUrl}/join-developer): Existing developer recruitment page.
 - [Book a 30-minute process review](${CADLENLY_URL}): Confirm current availability with the existing scheduler.
 - [Contact](${siteUrl}/contact): Discuss a process or partnership.
 - Email: sasha.ray@n8ndevelopers.com

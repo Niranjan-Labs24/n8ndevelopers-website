@@ -15,7 +15,7 @@ import GlobalDotAccent from "@/components/GlobalDotAccent"
 /** Keep the existing publishing experience separate from the marketing revamp. */
 export function SiteShell({ children }: { children: ReactNode }) {
   const pathname = usePathname()
-  const legacy = pathname === "/blogs" || pathname.startsWith("/blogs/") || pathname === "/join-developer" || pathname.startsWith("/join-developer/")
+  const legacy = pathname === "/blogs" || pathname.startsWith("/blogs/")
 
   if (legacy) {
     return (

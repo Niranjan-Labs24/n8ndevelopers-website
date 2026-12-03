@@ -106,13 +106,18 @@ for (const group of robots.split(/\n\s*\n/).filter(group => group.includes('User
 }
 assert(robots.includes('Sitemap: https://www.n8ndevelopers.com/sitemap.xml'))
 const sitemap = await (await fetch(new URL('/sitemap.xml', base))).text()
-for (const route of [...Object.keys(pages), ...answerPages.map(([path]) => path), '/blogs', '/join-developer']) assert(sitemap.includes(`<loc>https://www.n8ndevelopers.com${route === '/' ? '' : route}</loc>`), `sitemap: ${route}`)
+for (const route of [...Object.keys(pages), ...answerPages.map(([path]) => path), '/blogs']) assert(sitemap.includes(`<loc>https://www.n8ndevelopers.com${route === '/' ? '' : route}</loc>`), `sitemap: ${route}`)
 assert(!sitemap.includes('/blogs/admin'))
+const retiredRoute = '/join-developer'
+assert(!sitemap.includes(retiredRoute))
+const retiredPage = await fetch(new URL(retiredRoute, base), { redirect: 'manual' })
+assert.equal(retiredPage.status, 404, retiredRoute)
 for (const route of ['/llms.txt', '/llms-full.txt']) {
   const response = await fetch(new URL(route, base))
   assert.equal(response.status, 200, route)
   assert.match(response.headers.get('content-type'), /text\/(plain|markdown)/)
   const body = await response.text()
+  assert(!body.includes(retiredRoute), route)
   for (const marketing of Object.keys(pages)) assert(body.includes(`https://www.n8ndevelopers.com${marketing}`), `${route}: ${marketing}`)
   for (const [path] of answerPages) assert(body.includes(`${origin}${path}`), `${route}: ${path}`)
   if (route === '/llms-full.txt') {

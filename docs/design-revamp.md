@@ -8,7 +8,7 @@ Twenty marketing pages share the new cream/orange visual system, local fonts, su
 
 `content/site-pages.json` contains versioned copy, markup, page-specific styles and structured data extracted from the supplied reference. `components/design/page.tsx` renders this trusted content on the server, with scoped React interaction handlers. It does not accept runtime HTML from visitors. Shared components and all App Router routes are TypeScript/TSX. `styles/design` is scoped to `.revamp-site`.
 
-The existing blog pages, content and design are unchanged. Contentful clients initialize lazily when content is requested, so missing CMS configuration does not prevent the marketing site from building. Marketing navigation links to the existing https://www.n8ndevelopers.com/blogs. Local blog routes retain the original header, footer, promotions and theme through `components/legacy` and `SiteShell`; the join-developer page also retains its existing shell.
+The existing blog pages, content and design are unchanged. Contentful clients initialize lazily when content is requested, so missing CMS configuration does not prevent the marketing site from building. Marketing navigation links to the existing https://www.n8ndevelopers.com/blogs. Local blog routes retain the original header, footer, promotions and theme through `components/legacy` and `SiteShell`.
 
 ## Review behavior
 

@@ -5,7 +5,7 @@ The site provides unique metadata, canonical URLs and structured data on the red
 ## Crawler endpoints
 
 - `/robots.txt` allows cooperative search and AI crawlers on public pages. It includes explicit groups for Google, Bing, OpenAI search/user/training agents, Anthropic Claude agents, Perplexity, Apple, Amazon and DuckDuckGo agents. Each group carries the same exclusions for APIs and blog administration/preview routes; public blog pages, scripts, styles and images remain crawlable.
-- `/sitemap.xml` derives marketing URLs from the same route list as the application, then adds the existing blog and developer recruitment page. When the existing Contentful credentials are available, published blog entries are included. Blog modification dates are only emitted when a valid CMS updatedAt timestamp exists; marketing pages do not advertise invented update dates.
+- `/sitemap.xml` derives marketing URLs from the same route list as the application, then adds the Answers hub, its articles and the existing blog. When the existing Contentful credentials are available, published blog entries are included. Blog modification dates are only emitted when a valid CMS updatedAt timestamp exists; marketing pages do not advertise invented update dates.
 - `/llms.txt` provides a concise Markdown index of the public marketing pages, existing blog and actual contact/scheduling links.
 - `/llms-full.txt` provides server-generated readable marketing content. It omits navigation, form fields, booking controls, scripts and decorative elements. It does not duplicate or rewrite blog articles.
 - API responses and existing blog admin/preview routes receive `X-Robots-Tag: noindex, nofollow, noarchive`. These paths are not included in the sitemap.

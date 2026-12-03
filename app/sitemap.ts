@@ -18,7 +18,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     answerHubPath,
     ...answerContent.answers.map(({ slug }) => answerPath(slug)),
     '/blogs',
-    '/join-developer',
   ]
 
   const staticPages: MetadataRoute.Sitemap = routes.map((route) => ({
